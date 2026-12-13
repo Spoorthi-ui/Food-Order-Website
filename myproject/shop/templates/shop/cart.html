@@ -1,0 +1,39 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Cart{% endblock %}
+{% block css %}<link rel="stylesheet" href="{% static 'shop/css/Cart.css' %}">{% endblock %}
+{% block content %}
+    <!-- cart Header -->
+    <section class="CartHeader">
+        <h3>Your Cart Items</h3>
+    </section>
+
+    <!-- Food items -->
+    <section id="foodItems" class="food-items">
+        {% for line in lines %}
+        <div class="food-card">
+            <img src="{{ line.food.image_url }}" alt="{{ line.food.name }}">
+            <h3>{{ line.food.name }} -- ₹{{ line.food.price }}</h3>
+            <p>Quantity: {{ line.quantity }} &mdash; ₹{{ line.subtotal }}</p>
+            <form method="post" action="{% url 'cart-remove' %}">
+                {% csrf_token %}
+                <input type="hidden" name="food_id" value="{{ line.food.id }}">
+                <button type="submit">Remove Item</button>
+            </form>
+        </div>
+        {% endfor %}
+    </section>
+
+    <!-- cart summary -->
+    <section class="cartSummary">
+        <h2 id="total">Total Price: ₹{{ total }}/-</h2>
+        <form method="post" action="{% url 'cart-clear' %}">
+            {% csrf_token %}
+            <button type="submit">Clear cart</button>
+        </form>
+        <form method="post" action="{% url 'checkout' %}">
+            {% csrf_token %}
+            <button type="submit">Checkout</button>
+        </form>
+    </section>
+{% endblock %}

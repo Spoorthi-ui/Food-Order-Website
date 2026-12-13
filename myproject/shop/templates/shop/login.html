@@ -1,0 +1,16 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Login{% endblock %}
+{% block css %}<link rel="stylesheet" href="{% static 'shop/css/HomePage.css' %}">{% endblock %}
+{% block content %}
+<section class="page-box narrow">
+    <h2>Login</h2>
+    <form method="post" class="auth-form">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <input type="hidden" name="next" value="{{ next }}">
+        <button type="submit">Login</button>
+    </form>
+    <p>New here? <a href="{% url 'register' %}">Create an account</a></p>
+</section>
+{% endblock %}

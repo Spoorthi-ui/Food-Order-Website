@@ -1,0 +1,380 @@
+[
+ {
+  "id": 1,
+  "name": "Chiken Biryani",
+  "price": 150,
+  "category": "Biryani",
+  "image": "https://th.bing.com/th/id/OIP.0csI89pXHQSxumqiZz_tIwHaE8?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+ },
+ {
+  "id": 2,
+  "name": "Mutton Biryani",
+  "price": 200,
+  "category": "Biryani",
+  "image": "https://www.licious.in/blog/wp-content/uploads/2020/12/Mutton-Biryani.jpg"
+ },
+ {
+  "id": 3,
+  "name": "Panner Biryani",
+  "price": 120,
+  "category": "Biryani",
+  "image": "https://cdn.grofers.com/assets/search/usecase/banner/paneer_biryani_01.png"
+ },
+ {
+  "id": 4,
+  "name": "Mushroom Biryani",
+  "price": 100,
+  "category": "Biryani",
+  "image": "https://www.indianveggiedelight.com/wp-content/uploads/2019/09/mushroom-biryani-featured.jpg"
+ },
+ {
+  "id": 5,
+  "name": "Veg Biryani",
+  "price": 150,
+  "category": "Biryani",
+  "image": "https://www.cookingcarnival.com/wp-content/uploads/2025/09/Vegetable-Dum-Biryani-5.jpg"
+ },
+ {
+  "id": 6,
+  "name": "Hyderabadi Biryani",
+  "price": 350,
+  "category": "Biryani",
+  "image": "https://cdn.gulte.com/wp-content/uploads/2024/12/Hyderabadi-Biryani.jpg"
+ },
+ {
+  "id": 7,
+  "name": "Ambur Biryani",
+  "price": 200,
+  "category": "Biryani",
+  "image": "https://yellowchilis.com/wp-content/uploads/2020/12/ambur-special-chicken-biryani-star-biryani-1.jpg"
+ },
+ {
+  "id": 8,
+  "name": "Donne Biryani",
+  "price": 250,
+  "category": "Biryani",
+  "image": "https://www.munatycooking.com/wp-content/uploads/2024/03/Quick-Donne-Biryani-5.jpg"
+ },
+ {
+  "id": 9,
+  "name": "Cheese Pizza",
+  "price": 99,
+  "category": "Pizza",
+  "image": "https://thumbs.dreamstime.com/b/close-up-four-cheese-pizza-slice-close-up-shot-four-cheese-pizza-perfectly-melted-cheese-stretchy-gooey-ready-327216466.jpg?w=992"
+ },
+ {
+  "id": 10,
+  "name": "Corn Pizza",
+  "price": 150,
+  "category": "Pizza",
+  "image": "https://i.ytimg.com/vi/gUlsgxzY9GU/maxresdefault.jpg"
+ },
+ {
+  "id": 11,
+  "name": "Margherita Pizza",
+  "price": 150,
+  "category": "Pizza",
+  "image": "https://tse1.mm.bing.net/th/id/OIP.r6QNsFDrNL6nrOMhstm88gHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+ },
+ {
+  "id": 12,
+  "name": "Peri Peri Pizza",
+  "price": 250,
+  "category": "Pizza",
+  "image": "https://cdn.grofers.com/assets/search/usecase/banner/peri_peri_chicken_pizza_01.png"
+ },
+ {
+  "id": 13,
+  "name": "Veg Panner Pizza",
+  "price": 150,
+  "category": "Pizza",
+  "image": "https://i.pinimg.com/originals/89/9d/c4/899dc412981985dd9a1c9a2d5c914c61.jpg"
+ },
+ {
+  "id": 14,
+  "name": "Non Veg BBQ Pizza",
+  "price": 550,
+  "category": "Pizza",
+  "image": "https://www.giftstokolkata.com/wp-content/uploads/2022/11/pizza-non-veg-extra-vagenza-pizza-non-veg-extra-vagenza-1200x1200.jpg"
+ },
+ {
+  "id": 15,
+  "name": "Veg Loaded Pizza",
+  "price": 99,
+  "category": "Pizza",
+  "image": "https://images.stockcake.com/public/e/c/c/ecc0baa3-d954-4800-8304-90490b13c28a_large/vegetable-loaded-pizza-stockcake.jpg"
+ },
+ {
+  "id": 16,
+  "name": "Capriccisoa Pizza",
+  "price": 250,
+  "category": "Pizza",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.7sbZP1IL3cEF9YIq_pNVnAHaE8?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 17,
+  "name": "Veg Burger",
+  "price": 69,
+  "category": "Burger",
+  "image": "https://tse4.mm.bing.net/th/id/OIP.s07UsAo90pfNbIUBM-OTbAHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 18,
+  "name": "Cheese Burger",
+  "price": 79,
+  "category": "Burger",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.3HsaO5B8rCCGE7eIYY8i2AHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 19,
+  "name": "mexican burger",
+  "price": 86,
+  "category": "Burger",
+  "image": "https://tse4.mm.bing.net/th/id/OIP.t3mCJoAyzoAg9w4wD7CQMQHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 20,
+  "name": "chicken burger",
+  "price": 99,
+  "category": "Burger",
+  "image": "https://tse4.mm.bing.net/th/id/OIP.m93SV6ox1swkqRaBnEzbHgHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 21,
+  "name": "HamBurger",
+  "price": 89,
+  "category": "Burger",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.iOC9zMKtXvMNw8xA-6iZjAHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 22,
+  "name": "baby corn manchurian",
+  "price": 120,
+  "category": "Starters",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.BNtpLsVNyFvJKK7IC-lGRwHaE9?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 23,
+  "name": "mushroom chilli dry",
+  "price": 129,
+  "category": "Starters",
+  "image": "https://tse1.mm.bing.net/th/id/OIP.gfqrcs6aPF8NEBakXsQgUwHaFN?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 24,
+  "name": "lemon chicken",
+  "price": 169,
+  "category": "Starters",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.Ea1P6XIcjVvtQU3cvA-1UgHaLH?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 52,
+  "name": "tandoori paneer tikka",
+  "price": 170,
+  "category": "Starters",
+  "image": "https://tse4.mm.bing.net/th/id/OIP.meYXMY8z6uO5EF0Og2SsfwHaJ4?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 51,
+  "name": "Paneer 65",
+  "price": 130,
+  "category": "Starters",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.O9U4_o0I3bfOqiGepetH1QHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 25,
+  "name": "Chiken popcorn",
+  "price": 176,
+  "category": "Starters",
+  "image": "https://tse1.mm.bing.net/th/id/OIP.NMSJ3ZdHOBR3npefCyF-BQHaJi?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 26,
+  "name": "Chiken lolipop",
+  "price": 150,
+  "category": "Starters",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.3jDiQ-2SZXXo8SKXRup_BQHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 50,
+  "name": "Veg Momos",
+  "price": 80,
+  "category": "Starters",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.hA9Z9qUDEaJe-3PmDnAg3QHaE8?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 27,
+  "name": "Veg Roll",
+  "price": 150,
+  "category": "Rolls",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.O2eq0NmCJPbr7KKgmNmF_wHaFj?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 28,
+  "name": "Chicken Roll",
+  "price": 180,
+  "category": "Rolls",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.9UcuJtxgKdv9CnA5wHFQXwHaE8?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 29,
+  "name": "Spring Roll",
+  "price": 100,
+  "category": "Rolls",
+  "image": "https://tse4.mm.bing.net/th/id/OIP.k14ICh_56BnTrelydq8OdQHaFC?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 30,
+  "name": "Butter Garlic Chicken",
+  "price": 150,
+  "category": "Rolls",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.3QMO8IUWZoTFTv1KlTFgVQHaJ4?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 31,
+  "name": "Paneer Roll",
+  "price": 160,
+  "category": "Rolls",
+  "image": "https://ministryofcurry.com/wp-content/uploads/2019/10/kathi-roll_.jpg"
+ },
+ {
+  "id": 32,
+  "name": "Egg Roll",
+  "price": 130,
+  "category": "Rolls",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.iRHZ2I2odiAQIgt6aydtDAHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 33,
+  "name": "Cheese Corn Roll",
+  "price": 80,
+  "category": "Rolls",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.scm4plpxYPg2H8PZtaKa9gHaHa?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 34,
+  "name": "Chowmain Roll",
+  "price": 150,
+  "category": "Rolls",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.YwlnE5TAuQHPnqhTnSZ9TAHaEK?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 35,
+  "name": "Frozen Dessert",
+  "price": 180,
+  "category": "Dessert",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.NcHD2sV_1Y8iKVfUQ6_uewHaE8?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 36,
+  "name": "DBC",
+  "price": 150,
+  "category": "Dessert",
+  "image": "https://tse2.mm.bing.net/th/id/OIP.c0N6SqFeYW6XgxIp-QN_xQHaEK?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 37,
+  "name": "caka mocha",
+  "price": 250,
+  "category": "Dessert",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXUfzCyBFBoJ24hxb79usWnHWiAlyXDLoUjwK4PojGCg&s=10"
+ },
+ {
+  "id": 38,
+  "name": "Tres-leches",
+  "price": 350,
+  "category": "Dessert",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6IZUBJYGniD8FT7OGGPwKZDPs17_U6b5a7KTHsEG07g&s=10"
+ },
+ {
+  "id": 39,
+  "name": "kunafa",
+  "price": 180,
+  "category": "Dessert",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Mpp9YsLUGZlURM4Kv8Jz5-bSTC4nSY7K09xbIsGo8g&s=10"
+ },
+ {
+  "id": 40,
+  "name": "Choco Truffle",
+  "price": 130,
+  "category": "Dessert",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAyGj3IHVx30jX3Pi4_4qMeCki7YGSyzVMVtYzwmCM0A&s=10"
+ },
+ {
+  "id": 41,
+  "name": "Alfredo Pasta",
+  "price": 220,
+  "category": "Pasta",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU2d_YNC1mzSvcafVkWNICUmytOK_mGmOQS7bfP2dP7Q&s=10"
+ },
+ {
+  "id": 42,
+  "name": "Spagetti",
+  "price": 230,
+  "category": "Pasta",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLC_vDmGcKQQcWWpbjYWaWBavsDuGPEXnYQ0RGPyevUQ&s=10"
+ },
+ {
+  "id": 43,
+  "name": "White sause pasta",
+  "price": 240,
+  "category": "Pasta",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWg2kamRFy6NDnDnXhJeNqygFOUCYn29OkCTiXDWaXrw&s=10"
+ },
+ {
+  "id": 44,
+  "name": "Pasta",
+  "price": 150,
+  "category": "Pasta",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1p9Hv8ERgoZLf4r9qD5AqPLP2a6R9-Y_7N95kMXN7Vg&s=10"
+ },
+ {
+  "id": 45,
+  "name": "Chiken pasta",
+  "price": 250,
+  "category": "Pasta",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJHdcujK2ObPEdTPfXBgryTpEmEp-k8VDoQfaKEW6Hew&s=10"
+ },
+ {
+  "id": 46,
+  "name": "Mojito",
+  "price": 99,
+  "category": "Drinks",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2qMiOAaWPttk_CjEWWSfSSjmUKnL2oY54sAhNhJ4qw&s=10"
+ },
+ {
+  "id": 47,
+  "name": "Cherry lime mojito",
+  "price": 110,
+  "category": "Drinks",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRZ9g1JSnspEYVFZMlPexEvxPUiiO2z8SdNGReiME-Rw&s=10"
+ },
+ {
+  "id": 48,
+  "name": "Watermelon Mojito",
+  "price": 120,
+  "category": "Drinks",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-AHGmMF745-cZjQiPaFlqL-BRtO2afPealER2lQUgw&s=10"
+ },
+ {
+  "id": 49,
+  "name": "Mocha Latte",
+  "price": 150,
+  "category": "Drinks",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnXWAnAp_mvrutbVhHog3D8OhqlkCj8FVGUr057ThWDg"
+ },
+ {
+  "id": 53,
+  "name": "Bubble Tea",
+  "price": 100,
+  "category": "Drinks",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.CTpQAhWvgddsnH6I85Y2igHaLH?r=0&pid=Api&h=220&P=0"
+ },
+ {
+  "id": 54,
+  "name": "Classic margarita",
+  "price": 250,
+  "category": "Drinks",
+  "image": "https://tse3.mm.bing.net/th/id/OIP.wD0-Fq8dFKoZ_dr05zVZOAHaLH?r=0&pid=Api&h=220&P=0"
+ }
+]

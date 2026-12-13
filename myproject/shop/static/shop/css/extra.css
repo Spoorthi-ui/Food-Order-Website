@@ -1,0 +1,55 @@
+/* Additions for the Django version (your original CSS files are unchanged) */
+#navbar { width: auto; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
+.logout-form { display: inline; }
+.logout-form button {
+    background: none; border: none; color: aliceblue; cursor: pointer;
+    font-size: large; font-weight: 600; font-family: inherit;
+}
+.logout-form button:hover { border-bottom: 2px solid; }
+
+.category-container aside a { color: antiquewhite; text-decoration: none; }
+.category-container aside a:hover { border-bottom: none; }
+
+.page-box { max-width: 720px; margin: 30px auto; padding: 20px; background: #f6efe9; border-radius: 12px; color: #3A2216; }
+.page-box.narrow { max-width: 420px; }
+.page-box h2 { margin-bottom: 14px; }
+.page-box a { color: #603813; font-weight: 600; }
+.auth-form p { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.auth-form input { padding: 8px; border: 1px solid #603813; border-radius: 8px; }
+.auth-form .helptext, .auth-form ul { font-size: .8rem; color: #6b5547; }
+.auth-form .errorlist { color: #b00020; list-style: none; }
+.auth-form button {
+    padding: 10px 22px; border: none; border-radius: 25px; cursor: pointer;
+    background: rgb(73, 45, 4); color: antiquewhite; font-weight: 600;
+}
+.order-card { background: #fff; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; border: 1px solid #e3d5ca; }
+.order-top { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.order-card ul { margin-left: 20px; margin-bottom: 6px; }
+.order-total { font-weight: bold; }
+.muted { color: #7a6a5f; font-size: .9rem; }
+.badge { padding: 2px 10px; border-radius: 12px; font-size: .75rem; background: #fde8a6; }
+.badge.PREPARING { background: #cfe3ff; }
+.badge.DELIVERED { background: #c9f0d3; }
+
+.messages { max-width: 720px; margin: 16px auto 0; padding: 0 20px; }
+.message { padding: 10px 14px; border-radius: 8px; background: #fde8a6; color: #3A2216; font-weight: 600; }
+.message.success { background: #c9f0d3; color: #14532d; }
+.message.error { background: #f8d0d0; color: #7f1d1d; }
+
+/* Forms replacing the old JavaScript buttons */
+.content button {
+    padding: 8px 18px; border: none; border-radius: 10px; cursor: pointer;
+    background: #603813; color: aliceblue; font-weight: 700;
+}
+.content button:hover { background: #3A2216; }
+.food-card form { display: block; }
+.cartSummary form { display: inline-block; }
+.cartSummary form button {
+    padding: 13px 30px; margin: 0 8px; border: none; border-radius: 8px;
+    font-size: 16px; font-weight: 500; cursor: pointer;
+    background-color: antiquewhite; color: #222; transition: all 0.2s ease;
+}
+.cartSummary form button:hover {
+    background: rgb(73, 54, 31); color: antiquewhite;
+    transform: translateY(-2px); box-shadow: 0 5px 12px white;
+}

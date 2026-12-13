@@ -1,0 +1,26 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}My Orders{% endblock %}
+{% block css %}<link rel="stylesheet" href="{% static 'shop/css/HomePage.css' %}">{% endblock %}
+{% block content %}
+<section class="page-box">
+    <h2>My Orders</h2>
+    {% for o in orders %}
+    <div class="order-card">
+        <div class="order-top">
+            <b>Order #{{ o.id }}</b>
+            <span class="badge {{ o.status }}">{{ o.get_status_display }}</span>
+            <span class="muted">{{ o.created|date:"d M Y, h:i A" }}</span>
+        </div>
+        <ul>
+            {% for i in o.items.all %}
+            <li>{{ i.quantity }} x {{ i.food.name }} &mdash; &#8377;{{ i.subtotal }}</li>
+            {% endfor %}
+        </ul>
+        <p class="order-total">Total: &#8377;{{ o.total }}</p>
+    </div>
+    {% empty %}
+    <p class="muted">You have not placed any orders yet. <a href="{% url 'food' %}">Order something tasty!</a></p>
+    {% endfor %}
+</section>
+{% endblock %}

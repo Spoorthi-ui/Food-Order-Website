@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* navbar CSS */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #3A2216, #A1786E);
+}
+
+header h2{
+    color: antiquewhite;
+    font-style: italic;
+    font-weight: 600;
+}
+
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 300px;
+}
+
+#navbar a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 800;
+}
+
+#navbar a.active,
+a:hover{
+    border-bottom: 2px solid;
+}
+/* navbar CSS */
+
+
+/* first container */
+.maincontainer{
+    padding: 50px;
+    background: linear-gradient(to left, #b29f94, #603813);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.maincontainer .content-container{
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-container h2{
+    font-size: 40px;
+    font-style: italic;
+    color: antiquewhite;
+    margin-bottom: 20px;
+}
+
+.content-container p{
+    font-size: 20px;
+    color: antiquewhite;
+    margin-bottom: 10px;
+}
+
+.content-container div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-container a{
+    border: none;
+    padding: 10px 20px;
+    background-color: rgb(73, 45, 4);
+    width: fit-content;
+    border-radius: 25px;
+    color: rgba(249, 246, 245, 0.796);
+    text-decoration: none;
+    font-weight:600;
+    margin-right: 250px;
+    transition: all 0.3s linear;
+}
+
+.content-container a:hover{
+    transform: scale(1.1);
+    background-color: rgba(90, 49, 5, 0.749);
+    color: rgb(236, 238, 240);
+}
+
+.image-container img{
+    height: 380px;
+    width: 380px;
+}
+/* first container */
+
+
+/* category container */
+.category-container{
+    padding: 40px;
+    background: linear-gradient( #603813);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-container h3 {
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: x-large;
+    color: antiquewhite;
+}
+
+.category-container article{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.category-container article aside{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(131, 100, 54);
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: antiquewhite;
+    font-weight: 600;
+    transition: all 0.3s linear;
+}
+
+.category-container article aside:hover{
+    transform: scale(1.1);
+}
+/* category container */
+
+
+/* Footer */
+footer{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: whitesmoke;
+    background: linear-gradient(135deg, #3A2216, #A1786E);
+}
+/* Footer */

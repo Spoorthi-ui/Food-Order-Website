@@ -1,0 +1,37 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Food Page{% endblock %}
+{% block css %}<link rel="stylesheet" href="{% static 'shop/css/FoodPage.css' %}">{% endblock %}
+{% block content %}
+    <!--header container-->
+    <article id="headerContainer">
+        <h1>Food ordering app </h1>
+    </article>
+
+    <!--category container-->
+    <form method="get" action="{% url 'food' %}" class="content">
+        <select name="category" id="category">
+            <option value="All">All</option>
+            {% for c in categories %}<option value="{{ c.name }}" {% if c.name == selected %}selected{% endif %}>{{ c.name }}</option>{% endfor %}
+        </select>
+        <input type="search" name="q" id="searchBox" placeholder="Search Food..." value="{{ q }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <!--food lists-->
+    <section id="food-lists" class="foodContainer">
+        {% for item in foods %}
+        <div class="food-card">
+<img src="{{ item.image_url }}" alt="{{ item.name }}" referrerpolicy="no-referrer">            <h3>{{ item.name }} -- ₹{{ item.price }}</h3>
+            <form method="post" action="{% url 'cart-add' %}">
+                {% csrf_token %}
+                <input type="hidden" name="food_id" value="{{ item.id }}">
+                <input type="hidden" name="next" value="{{ request.get_full_path }}">
+                <button type="submit">Add to cart</button>
+            </form>
+        </div>
+        {% empty %}
+        <p>No food found.</p>
+        {% endfor %}
+    </section>
+{% endblock %}

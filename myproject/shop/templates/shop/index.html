@@ -1,0 +1,31 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Food Zone - Home{% endblock %}
+{% block css %}<link rel="stylesheet" href="{% static 'shop/css/HomePage.css' %}">{% endblock %}
+{% block content %}
+    <!--first container-->
+    <section class="maincontainer">
+        <article class="content-container">
+            <h2>We Deliver Delicious Food for Food Lovers</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil in doloremque, nisi ducimus quam, repudiandae dolorum fugit iure delectus numquam aut rerum, sint quidem tempora.</p>
+            <div>
+                <a href="{% url 'food' %}">Order Now</a>
+            </div>
+        </article>
+        <article class="image-container">
+            <img src="https://png.pngtree.com/png-clipart/20250518/original/pngtree-delivery-girl-on-scooter-png-image_21024856.png" alt="">
+        </article>
+    </section>
+    <!--first container-->
+
+    <!---category container-->
+    <section class="category-container">
+        <h3>Shop by Category</h3>
+        <article>
+            {% for c in categories %}
+            <aside class="category"><a href="{% url 'food' %}?category={{ c.name|urlencode }}">{{ c.name }}</a></aside>
+            {% endfor %}
+        </article>
+    </section>
+    <!---category container-->
+{% endblock %}
